@@ -2,7 +2,7 @@
 
 I turn ideas into working digital products. I am a digital product engineer and Flutter developer with more than 5 years of experience, and I take on the whole technical side: mobile, web, backend and desktop.
 
-**[Portfolio](https://togrulagayev.com/en)** · **[CV](https://togrulagayev.com/assets/toghrul_aghayev_cv.pdf)** · **[LinkedIn](https://www.linkedin.com/in/togrulagayev)** · **[me@togrulagayev.com](mailto:me@togrulagayev.com)**
+<a href="https://togrulagayev.com/en"><img src="assets/links/portfolio.svg" alt="Portfolio"></a> <a href="https://togrulagayev.com/assets/toghrul_aghayev_cv.pdf"><img src="assets/links/cv.svg" alt="CV"></a> <a href="https://www.linkedin.com/in/togrulagayev"><img src="assets/links/linkedin.svg" alt="LinkedIn"></a> <a href="mailto:me@togrulagayev.com"><img src="assets/links/email.svg" alt="me@togrulagayev.com"></a>
 
 ## Selected work
 
@@ -11,24 +11,24 @@ I turn ideas into working digital products. I am a digital product engineer and 
     <td width="50%" valign="top">
       <a href="https://togrulagayev.com/en/work/evlilik"><img src="assets/work-evlilik.jpg" alt="Evlilik.az on a wide screen and a video call on a phone"></a>
       <p><b>A matchmaking platform for people who want to marry.</b><br>Main developer of the mobile and web apps: calls with LiveKit, live selfie verification, real-time chat.</p>
-      <p><a href="https://togrulagayev.com/en/work/evlilik">Case study</a> · <a href="https://evlilik.az/app">Web app</a></p>
+      <p><a href="https://togrulagayev.com/en/work/evlilik"><img src="assets/links/case-study.svg" alt="Evlilik.az: Case study"></a> <a href="https://evlilik.az/app"><img src="assets/links/web-app.svg" alt="Evlilik.az: Web app"></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://togrulagayev.com/en/work/tenderyard"><img src="assets/work-tenderyard.jpg" alt="TenderYard: listings, a call, short videos and chat"></a>
       <p><b>A marketplace where you can call the seller.</b><br>I built the mobile app: audio and video calls with WebRTC, a short-video feed, chat, subscriptions.</p>
-      <p><a href="https://togrulagayev.com/en/work/tenderyard">Case study</a> · <a href="https://apps.apple.com/az/app/tenderyard/id6503719231">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.tenderyard.android.release">Google Play</a></p>
+      <p><a href="https://togrulagayev.com/en/work/tenderyard"><img src="assets/links/case-study.svg" alt="TenderYard: Case study"></a> <a href="https://apps.apple.com/az/app/tenderyard/id6503719231"><img src="assets/links/app-store.svg" alt="TenderYard: App Store"></a> <a href="https://play.google.com/store/apps/details?id=com.tenderyard.android.release"><img src="assets/links/google-play.svg" alt="TenderYard: Google Play"></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://togrulagayev.com/en/work/yadet"><img src="assets/work-yadet.jpg" alt="The YadEt website on a laptop and the app on two phones"></a>
       <p><b>Grave care and memorials for families who live far away.</b><br>I built the mobile app and the website: two roles in one app, four languages.</p>
-      <p><a href="https://togrulagayev.com/en/work/yadet">Case study</a> · <a href="https://yadet.me">Website</a> · <a href="https://apps.apple.com/us/app/yadet/id6758552096">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.yadet.android.release">Google Play</a></p>
+      <p><a href="https://togrulagayev.com/en/work/yadet"><img src="assets/links/case-study.svg" alt="YadEt: Case study"></a> <a href="https://yadet.me"><img src="assets/links/website.svg" alt="YadEt: Website"></a> <a href="https://apps.apple.com/us/app/yadet/id6758552096"><img src="assets/links/app-store.svg" alt="YadEt: App Store"></a> <a href="https://play.google.com/store/apps/details?id=com.yadet.android.release"><img src="assets/links/google-play.svg" alt="YadEt: Google Play"></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://togrulagayev.com/en/work/passmate"><img src="assets/work-passmate.jpg" alt="PassMate on Windows and its password generator"></a>
       <p><b>A password manager that cannot read your passwords.</b><br>My own product: Argon2id and AES-256-GCM on the device. Live on Windows, mobile in development.</p>
-      <p><a href="https://togrulagayev.com/en/work/passmate">Case study</a> · <a href="https://apps.microsoft.com/detail/9p0nvmbvm2pb">Microsoft Store</a></p>
+      <p><a href="https://togrulagayev.com/en/work/passmate"><img src="assets/links/case-study.svg" alt="PassMate: Case study"></a> <a href="https://apps.microsoft.com/detail/9p0nvmbvm2pb"><img src="assets/links/microsoft-store.svg" alt="PassMate: Microsoft Store"></a></p>
     </td>
   </tr>
 </table>
@@ -46,13 +46,13 @@ I turn ideas into working digital products. I am a digital product engineer and 
 
 ## Open source
 
-**[flutter_ringtone_player_plus](https://pub.dev/packages/flutter_ringtone_player_plus)** plays system ringtones, alarms, notification sounds and custom audio on Android and iOS. It is a maintained successor of flutter_ringtone_player.
+**flutter_ringtone_player_plus** plays system ringtones, alarms, notification sounds and custom audio on Android and iOS. It is a maintained successor of flutter_ringtone_player.
 
 - Native code in Kotlin and Swift, with a type-safe Pigeon channel
 - Unit, Robolectric, XCTest and integration tests in CI
 - 160 of 160 pub points
 
-[![pub.dev version](https://img.shields.io/pub/v/flutter_ringtone_player_plus?style=flat-square&label=pub.dev&labelColor=101114&color=B7F34A)](https://pub.dev/packages/flutter_ringtone_player_plus)
+<a href="https://pub.dev/packages/flutter_ringtone_player_plus"><img align="middle" src="https://img.shields.io/pub/v/flutter_ringtone_player_plus?style=flat-square&label=pub.dev&labelColor=101114&color=B7F34A" alt="flutter_ringtone_player_plus on pub.dev"></a> <a href="https://github.com/togrulagayev/flutter_ringtone_player_plus"><img align="middle" src="assets/links/source.svg" alt="Source code of flutter_ringtone_player_plus"></a>
 
 ## What I work with
 
