@@ -46,23 +46,23 @@ I turn ideas into working digital products. I am a digital product engineer and 
 
 ## Open source
 
-**flutter_ringtone_player_plus** plays system ringtones, alarms, notification sounds and custom audio on Android and iOS. It is a maintained successor of flutter_ringtone_player.
+**flutter_ringtone_player_plus** plays system ringtones, alarms, notification sounds and custom audio on Android, iOS, macOS and web. It is a maintained successor of flutter_ringtone_player.
 
 - Native code in Kotlin and Swift, with a type-safe Pigeon channel
 - Unit, Robolectric, XCTest and integration tests in CI
 - 160 of 160 pub points
 
-<a href="https://pub.dev/packages/flutter_ringtone_player_plus"><img align="middle" src="https://img.shields.io/pub/v/flutter_ringtone_player_plus?style=flat-square&label=pub.dev&labelColor=101114&color=B7F34A" alt="flutter_ringtone_player_plus on pub.dev"></a> <a href="https://github.com/togrulagayev/flutter_ringtone_player_plus"><img align="middle" src="assets/links/source.svg" alt="Source code of flutter_ringtone_player_plus"></a>
+<a href="https://pub.dev/packages/flutter_ringtone_player_plus"><img src="assets/links/pub-dev.svg" alt="flutter_ringtone_player_plus on pub.dev"></a> <a href="https://github.com/togrulagayev/flutter_ringtone_player_plus"><img src="assets/links/source.svg" alt="Source code of flutter_ringtone_player_plus"></a>
 
 ## What I work with
 
-| | |
-|:--|:--|
-| **Mobile and desktop** | Flutter, Dart, Kotlin, Swift, Bloc, Riverpod, Clean Architecture |
-| **Web** | TypeScript, React, Next.js, Astro, Flutter Web |
-| **Backend** | .NET, C#, PostgreSQL, Firebase, Docker, GitHub Actions |
-| **Real time** | WebRTC, LiveKit, SignalR, WebSocket, FCM, CallKit |
-| **Security** | AES-256-GCM, Argon2id, JWT, biometric unlock |
+<table>
+  <tr><td><b>Mobile and desktop</b></td><td>Flutter, Dart, Kotlin, Swift, Bloc, Riverpod, Clean Architecture</td></tr>
+  <tr><td><b>Web</b></td><td>TypeScript, React, Next.js, Astro, Flutter Web</td></tr>
+  <tr><td><b>Backend</b></td><td>.NET, C#, PostgreSQL, Firebase, Docker, GitHub Actions</td></tr>
+  <tr><td><b>Real time</b></td><td>WebRTC, LiveKit, SignalR, WebSocket, FCM, CallKit</td></tr>
+  <tr><td><b>Security</b></td><td>AES-256-GCM, Argon2id, JWT, biometric unlock</td></tr>
+</table>
 
 ## Experience
 
