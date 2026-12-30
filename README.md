@@ -69,7 +69,7 @@ I turn ideas into working digital products. I am a digital product engineer and 
 | Period | Role | Company |
 |:--|:--|:--|
 | 06/2024 – now | Flutter Developer | TenderYard LLC |
-| 01/2025 – now | Flutter Developer | YadEt |
+| 01/2025 – 05/2026 | Flutter Developer | YadEt |
 | 01/2023 – 12/2024 | Flutter Developer and Instructor | Codelandia IT School |
 | 05/2022 – 11/2022 | Flutter Developer | Freelance |
 | 11/2021 – 03/2022 | Flutter Developer Intern and Mentor | TechCamp |
